@@ -1,0 +1,6 @@
+/dxi_camera:
+  ros__parameters:
+    camera_name: dxi_camera
+    exposure_time: 1000
+    fps: 100
+    idx: 0

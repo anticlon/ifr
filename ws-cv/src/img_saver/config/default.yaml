@@ -1,0 +1,16 @@
+camera:
+  ros__parameters:
+    analog_gain: 0.0
+    camera_info_url: package://daheng_camera/config/camera_info.yaml
+    camera_name: dxi_camera
+    cvtype: 0
+    exposure_time: 4000.0
+    flip: false
+    fps: 100.0
+    use_sensor_data_qos: false
+    use_trigger: -1
+img_saver:
+  ros__parameters:
+    dir: "~/ifr-ros2/data/img_saver"
+    period: 1.0
+    max: 200

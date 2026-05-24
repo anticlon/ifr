@@ -1,0 +1,37 @@
+camera:
+  ros__parameters:
+    analog_gain: 0.0
+    camera_info_url: package://daheng_camera/config/camera_info.yaml
+    camera_name: dxi_camera
+    cvtype: 0
+    exposure_time: 5000.0 
+    flip: false
+    fps: 12.0
+    use_sensor_data_qos: false
+    use_trigger: -1
+    rgb_balance:
+      r: 2.3063
+      g: 1.0000
+      b: 2.2250
+    saturation: -12
+    saturation.enable: true
+
+ball_detect:
+  ros__parameters:
+    params: "config/aruco_param.yml"
+    markerLength: 0.096
+    baudrate: 115200
+    bytesize: 8
+    flowcontrol: 0
+    parity: 0
+    port: /dev/ttyACM0
+    stopbits: 1
+    timeout: 500
+    # model: "model/ballv10.torchscript"
+    # thread_num: 20
+    # max_wait: 200
+    # max_detect_size: 32
+    # max_handler_size: 32
+    
+
+

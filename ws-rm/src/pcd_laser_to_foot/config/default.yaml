@@ -1,0 +1,4 @@
+pointcloud_transformer:
+  ros__parameters:
+    save_dir: ""
+    laser_map_topic: "/Laser_map"

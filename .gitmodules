@@ -1,0 +1,18 @@
+[submodule "ws-cv/src"]
+	path = ws-cv/src
+	url = ../ifr-ros2-cv.git
+[submodule "ws-sentry-lib/src"]
+	path = ws-sentry-lib/src
+	url = ../ifr-ros2-sentry-lib.git
+[submodule "ws-rc/src"]
+	path = ws-rc/src
+	url = ../robocon2024.git
+[submodule "ws-rm/src"]
+	path = ws-rm/src
+	url = ../ifr-ros2-rm.git
+[submodule "deploy"]
+	path = deploy
+	url = ../ros2-deploy.git
+[submodule "ws-zed/src/zed-ros2-wrapper"]
+	path = ws-zed/src/zed-ros2-wrapper
+	url = ../../stereolabs/zed-ros2-wrapper.git

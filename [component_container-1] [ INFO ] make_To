@@ -1,0 +1,285 @@
+[component_container-1] [   INFO   ] make_TopHumps FAIL: collinear=84.9 > limit=25.0
+[component_container-1] [   WARN   ] fan active get_top_humps : 无法形成有效的突起点组合,过滤后的突起点数：3
+[component_container-1] [   INFO   ]   hump[0]: vertex=(645.0,673.9), dir=(-0.884,0.467)
+[component_container-1] [   INFO   ]   hump[1]: vertex=(675.5,676.8), dir=(0.892,0.451)
+[component_container-1] [   INFO   ]   hump[2]: vertex=(677.8,664.9), dir=(0.981,-0.195)
+[component_container-1] [   INFO   ] getActiveFunCorners: top_humps=0
+[component_container-1] [   WARN   ] fan active: top_humps empty after getTopHumps
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=294.5, w=39.7, h=29.0, side_ratio=1.37
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area_ratio=0.256, limits=[0.05, 0.60]
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area_peri_ratio=0.00588, limits=[0.00020, 0.03000]
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=294.5, limits=[100.0, 20000.0]
+[component_container-1] [   INFO   ] getActiveFunCorners: line_pairs=4 (need >= 4)
+[component_container-1] [   INFO   ] make_TopHumps FAIL: collinear=76.4 > limit=25.0
+[component_container-1] [   WARN   ] fan active get_top_humps : 无法形成有效的突起点组合,过滤后的突起点数：3
+[component_container-1] [   INFO   ]   hump[0]: vertex=(666.2,642.5), dir=(-0.952,0.305)
+[component_container-1] [   INFO   ]   hump[1]: vertex=(669.2,649.9), dir=(-0.839,0.544)
+[component_container-1] [   INFO   ]   hump[2]: vertex=(700.3,645.3), dir=(0.951,0.310)
+[component_container-1] [   INFO   ] getActiveFunCorners: top_humps=0
+[component_container-1] [   WARN   ] fan active: top_humps empty after getTopHumps
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=378.5, w=42.9, h=28.6, side_ratio=1.50
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area_ratio=0.309, limits=[0.05, 0.60]
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area_peri_ratio=0.01022, limits=[0.00020, 0.03000]
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=378.5, limits=[100.0, 20000.0]
+[component_container-1] [   INFO   ] getActiveFunCorners: line_pairs=4 (need >= 4)
+[component_container-1] [   INFO   ] make_TopHumps FAIL: collinear=84.4 > limit=25.0
+[component_container-1] [   WARN   ] fan active get_top_humps : 无法形成有效的突起点组合,过滤后的突起点数：3
+[component_container-1] [   INFO   ]   hump[0]: vertex=(728.2,614.5), dir=(0.998,0.066)
+[component_container-1] [   INFO   ]   hump[1]: vertex=(692.5,622.2), dir=(-0.976,0.217)
+[component_container-1] [   INFO   ]   hump[2]: vertex=(688.0,608.2), dir=(-0.888,0.461)
+[component_container-1] [   INFO   ] getActiveFunCorners: top_humps=0
+[component_container-1] [   WARN   ] fan active: top_humps empty after getTopHumps
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=527.0, w=38.0, h=27.0, side_ratio=1.41
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area_ratio=0.514, limits=[0.05, 0.60]
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area_peri_ratio=0.01733, limits=[0.00020, 0.03000]
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=527.0, limits=[100.0, 20000.0]
+[component_container-1] [   INFO   ] getActiveFunCorners: line_pairs=2 (need >= 4)
+[component_container-1] [   WARN   ] fan active: line_pairs insufficient, count=2, need >= 4
+[component_container-1] [   INFO   ] RuneFanActive make_feature: area=294.5, w=35.9, h=11.9, side_ratio=3.02
+[component_container-1] [   INFO   ] RuneFanActive make_feature FAIL: side_ratio=3.02 > 1.70
+[component_container-1] [   INFO   ] RuneCenter::find START: total_contours=125, masked=7
+[component_container-1] [   INFO   ] isHierarchyCenter idx=0: h=[1,-1,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=0: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=27, area=17.5
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=17.5 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=1: h=[2,0,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=1: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=10, area=5.0
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=5.0 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=2: h=[3,1,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=2: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=14, area=10.0
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=10.0 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=3: h=[4,2,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=3: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=10, area=6.0
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=6.0 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=4: h=[6,3,5,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=4: 1child, dis=0.75, size=8.06, ratio=0.093, limit=0.080, child_pts=16
+[component_container-1] [   INFO   ] isHierarchyCenter idx=4: PASS (ratio > limit)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=23, area=46.5
+[component_container-1] [   INFO   ] RuneCenter make_feature: width=8.5, height=7.6, side_ratio=1.128, limits=[0.20, 2.50]
+[component_container-1] [   INFO   ] RuneCenter make_feature: roundness=0.725, limits=[0.10, 0.90]
+[component_container-1] [   INFO   ] RuneCenter make_feature: sub_area_ratio=0.602, limit=0.50, sub_count=1
+[component_container-1] [   INFO   ] RuneCenter make_feature: convex_area_ratio=0.894, limit=0.30
+[component_container-1] [   INFO   ] RuneCenter make_feature PASS: area=46.5, roundness=0.725, side_ratio=1.128
+[component_container-1] [   INFO   ] isHierarchyCenter idx=5: h=[-1,-1,-1,4]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=5: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=6: h=[7,4,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=6: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=8, area=5.0
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=5.0 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=7: h=[8,6,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=7: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=9, area=6.5
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=6.5 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=14: h=[15,8,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=14: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=9, area=5.5
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=5.5 < MIN=20.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=16: h=[17,-1,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=16: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=17: h=[18,16,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=17: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=18: h=[19,17,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=18: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=19: h=[20,18,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=19: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=20: h=[21,19,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=20: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=21: h=[22,20,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=21: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=22: h=[23,21,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=22: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=23: h=[24,22,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=23: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=24: h=[25,23,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=24: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=25: h=[26,24,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=25: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=26: h=[27,25,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=26: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=27: h=[28,26,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=27: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=28: h=[29,27,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=28: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=29: h=[30,28,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=29: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=30: h=[31,29,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=30: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=31: h=[32,30,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=31: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=32: h=[33,31,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=32: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=33: h=[34,32,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=33: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=34: h=[35,33,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=34: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=35: h=[36,34,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=35: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=36: h=[37,35,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=36: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=37: h=[38,36,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=37: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=38: h=[39,37,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=38: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=39: h=[40,38,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=39: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=40: h=[41,39,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=40: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=41: h=[42,40,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=41: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=42: h=[43,41,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=42: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=43: h=[44,42,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=43: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=44: h=[45,43,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=44: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=45: h=[46,44,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=45: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=46: h=[47,45,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=46: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=47: h=[48,46,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=47: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=48: h=[49,47,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=48: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=49: h=[50,48,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=49: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=50: h=[51,49,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=50: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=51: h=[52,50,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=51: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=52: h=[53,51,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=52: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=53: h=[54,52,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=53: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=54: h=[55,53,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=54: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=55: h=[56,54,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=55: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=56: h=[57,55,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=56: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=57: h=[58,56,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=57: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=58: h=[59,57,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=58: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=59: h=[60,58,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=59: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=60: h=[61,59,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=60: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=61: h=[62,60,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=61: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=62: h=[63,61,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=62: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=63: h=[64,62,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=63: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=64: h=[65,63,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=64: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=65: h=[66,64,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=65: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=66: h=[67,65,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=66: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=67: h=[68,66,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=67: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=68: h=[69,67,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=68: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=69: h=[70,68,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=69: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=70: h=[71,69,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=70: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=71: h=[72,70,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=71: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=72: h=[73,71,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=72: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=73: h=[74,72,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=73: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=74: h=[75,73,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=74: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=75: h=[76,74,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=75: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=76: h=[77,75,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=76: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=77: h=[78,76,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=77: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=78: h=[79,77,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=78: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=79: h=[-1,78,-1,15]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=79: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=80: h=[101,15,81,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=80: 1child, dis=39.80, size=72.68, ratio=0.548, limit=0.080, child_pts=17
+[component_container-1] [   INFO   ] isHierarchyCenter idx=80: PASS (ratio > limit)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=479, area=2020.5
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: area=2020.5 > MAX=1500.0
+[component_container-1] [   INFO   ] isHierarchyCenter idx=81: h=[82,-1,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=81: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=82: h=[83,81,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=82: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=83: h=[84,82,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=83: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=84: h=[85,83,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=84: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=85: h=[86,84,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=85: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=86: h=[87,85,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=86: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=87: h=[88,86,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=87: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=88: h=[89,87,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=88: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=89: h=[90,88,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=89: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=90: h=[91,89,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=90: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=91: h=[92,90,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=91: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=92: h=[93,91,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=92: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=93: h=[94,92,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=93: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=94: h=[95,93,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=94: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=95: h=[96,94,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=95: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=96: h=[97,95,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=96: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=97: h=[98,96,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=97: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=98: h=[99,97,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=98: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=99: h=[100,98,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=99: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=100: h=[-1,99,-1,80]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=100: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=101: h=[102,80,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=101: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=72, area=34.0
+[component_container-1] [   INFO   ] RuneCenter make_feature: width=16.3, height=9.4, side_ratio=1.727, limits=[0.20, 2.50]
+[component_container-1] [   INFO   ] RuneCenter make_feature: roundness=0.060, limits=[0.10, 0.90]
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: roundness=0.060 < MIN=0.10
+[component_container-1] [   INFO   ] isHierarchyCenter idx=102: h=[103,101,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=102: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=63, area=35.5
+[component_container-1] [   INFO   ] RuneCenter make_feature: width=16.6, height=8.9, side_ratio=1.852, limits=[0.20, 2.50]
+[component_container-1] [   INFO   ] RuneCenter make_feature: roundness=0.081, limits=[0.10, 0.90]
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: roundness=0.081 < MIN=0.10
+[component_container-1] [   INFO   ] isHierarchyCenter idx=103: h=[106,102,104,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=103: 1child, dis=6.89, size=26.08, ratio=0.264, limit=0.080, child_pts=18
+[component_container-1] [   INFO   ] isHierarchyCenter idx=103: PASS (ratio > limit)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=165, area=248.5
+[component_container-1] [   INFO   ] RuneCenter make_feature: width=33.4, height=18.8, side_ratio=1.775, limits=[0.20, 2.50]
+[component_container-1] [   INFO   ] RuneCenter make_feature: roundness=0.086, limits=[0.10, 0.90]
+[component_container-1] [   INFO   ] RuneCenter make_feature FAIL: roundness=0.086 < MIN=0.10
+[component_container-1] [   INFO   ] isHierarchyCenter idx=104: h=[105,-1,-1,103]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=104: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=105: h=[-1,104,-1,103]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=105: FAIL (no siblings or has parent)
+[component_container-1] [   INFO   ] isHierarchyCenter idx=106: h=[107,103,-1,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=106: PASS (no children)
+[component_container-1] [   INFO   ] RuneCenter make_feature START: pts=37, area=41.5
+[component_container-1] [   INFO   ] RuneCenter make_feature: width=11.8, height=9.8, side_ratio=1.200, limits=[0.20, 2.50]
+[component_container-1] [   INFO   ] RuneCenter make_feature: roundness=0.269, limits=[0.10, 0.90]
+[component_container-1] [   INFO   ] RuneCenter make_feature: sub_area_ratio=0.000, limit=0.50, sub_count=0
+[component_container-1] [   INFO   ] RuneCenter make_feature: convex_area_ratio=0.519, limit=0.30
+[component_container-1] [   INFO   ] RuneCenter make_feature PASS: area=41.5, roundness=0.269, side_ratio=1.200
+[component_container-1] [   INFO   ] isHierarchyCenter idx=107: h=[111,106,108,-1]
+[component_container-1] [   INFO   ] isHierarchyCenter idx=107: 1child, dis=9.80, size=29.99, ratio=0.327, limit=0.080, child_pts=20

@@ -1,0 +1,1 @@
+https://github.com/foxglove/ros_foxglove_msgs.git

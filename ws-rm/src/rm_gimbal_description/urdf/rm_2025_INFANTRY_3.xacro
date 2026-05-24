@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- RoboMaster 2025 步兵3号 -->
+<robot name="rm_2025_INFANTRY_3"
+  xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <link name="odom" />
+  <link name="gimbal_middle_link" />
+  <link name="gun_link" />
+  <link name="camera_link" />
+  <link name="camera_optical_frame" />
+
+  <joint name="gimbal_joint" type="floating">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="odom" />
+    <child link="gimbal_middle_link" />
+  </joint>
+
+  <joint name="gun_joint" type="fixed">
+    <origin xyz="0.01 -0.01 -0.07" rpy="0 0 0" />
+    <parent link="gimbal_middle_link" />
+    <child link="gun_link" />
+  </joint>
+
+
+  <joint name="camera_joint" type="fixed">
+    <origin xyz="0.02000 -0.0650000 0.005" rpy="${0/180*pi} ${-5/180*pi} ${1/180*pi}" />
+    <parent link="gimbal_middle_link" />
+    <child link="camera_link" />
+  </joint>
+
+
+  <joint name="camera_optical_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="${-pi/2} 0 ${-pi/2}" />
+    <parent link="camera_link" />       
+    <child link="camera_optical_frame" />
+  </joint>
+
+</robot>

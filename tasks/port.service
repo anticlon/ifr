@@ -1,0 +1,16 @@
+[Unit]
+Description=Trigger serial port permission
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root
+ExecStartPre=/bin/bash -c 'udevadm control --reload-rules'
+ExecStart=/bin/bash -c 'udevadm trigger'
+Restart=no
+StandardOutput=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+StandardError=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+
+[Install]
+WantedBy=multi-user.target

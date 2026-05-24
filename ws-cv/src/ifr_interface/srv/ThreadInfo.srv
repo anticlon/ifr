@@ -1,0 +1,8 @@
+# Request part
+string name
+int32 pid
+int32 tid
+
+---
+# Response part
+int32 val

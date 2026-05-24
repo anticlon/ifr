@@ -1,0 +1,23 @@
+{
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.autopep8"
+  },
+  "autopep8.args": [
+    "--max-line-length",
+    "120",
+    "--experimental",
+    "--aggressive"
+  ],
+  "python.analysis.extraPaths": [
+    "./tools"
+  ],
+  "files.exclude": {
+    "ws-*/build": true,
+    "ws-*/install": true,
+    "ws-*/.cache": true,
+    "ws-*/log": true,
+    "ws-*/.gitignore": true
+  },
+  "cmake.sourceDirectory": "/home/ifr/ifr-ros2/ws-rc/src/rc24_ball_detect"
+}

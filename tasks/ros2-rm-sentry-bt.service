@@ -1,0 +1,18 @@
+[Unit]
+Description=Auto Sentry Service for ROS2
+After=network.target
+
+[Service]
+Type=simple
+User=ifr
+WorkingDirectory={{ROOT_DIR}}/ws-rm/src
+Environment="ROS_LOCALHOST_ONLY=1"
+ExecStartPre=/bin/rm -f {{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+ExecStart=/bin/bash -c '{{ROOT_DIR}}/tools/log_head.bash ; source /opt/ros/foxy/setup.bash; source {{ROOT_DIR}}/ws-sentry-lib/install/local_setup.bash; source {{ROOT_DIR}}/ws-cv/install/local_setup.bash; source {{ROOT_DIR}}/ws-rm/install/local_setup.bash; ros2 launch rm_sentry_ai bt.launch.py'
+Restart=always
+RestartSec=1
+StandardOutput=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+StandardError=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+libzmq3-dev
+libgraphicsmagick++1-dev
+libompl-dev
+libceres-dev
+ros-$ROS_DISTRO-gazebo-ros-pkgs
+ros-$ROS_DISTRO-octomap-msgs
+ros-$ROS_DISTRO-test-msgs
+ros-$ROS_DISTRO-behaviortree-cpp-v3
+ros-$ROS_DISTRO-pcl-ros
+ros-$ROS_DISTRO-octomap-ros
+ros-$ROS_DISTRO-nmea-msgs
+ros-$ROS_DISTRO-geographic-msgs
+ros-$ROS_DISTRO-diagnostic-updater
+ros-$ROS_DISTRO-robot-localization

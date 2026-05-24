@@ -1,0 +1,55 @@
+[Unit]
+Description=Auto Aim Record Service for ROS2
+After=network.target
+
+[Service]
+Type=simple
+User=ifr
+WorkingDirectory={{ROOT_DIR}}/records
+Environment="ROS_LOCALHOST_ONLY=1"
+ExecStart=/bin/bash -c '{{ROOT_DIR}}/tools/log_head.bash; \
+    source /opt/ros/foxy/setup.bash; \
+    source {{ROOT_DIR}}/ws-cv/install/local_setup.bash; \
+    source {{ROOT_DIR}}/ws-rm/install/local_setup.bash; \
+    ros2 bag record -s mcap \
+    /camera/camera_info \
+    /ifr/watcher/cpu/infos \
+    /rm/tracker/info \
+    /rm/tracker/target \
+    /tracker/marker \
+    /rm/finder/markers \
+    /rm/finder/debug/img_markers/bad_inner \
+    /rm/finder/debug/img_markers/bad_light \
+    /rm/finder/debug/img_markers/bad_number \
+    /rm/finder/debug/img_markers/contour \
+    /rm/finder/debug/img_markers/good_inner \
+    /rm/finder/debug/img_markers/good_light \
+    /rm/finder/debug/img_markers/good_number \
+    /rm/self_team \
+    /tf \
+    /tf_static \
+    /rm/finder/debug/src \
+    /serial/data \
+    /rm/finder/debug/number_sm \
+    /rm/finder/debug/number_lg \
+    /scan \
+    /rosout \
+    /can_init \
+    /serial/referee/GameStatus \
+    /serial/referee/GameResult \
+    /serial/referee/GameRobotHP \
+    /serial/referee/EventData \
+    /serial/referee/GameRobotStatus \
+    /serial/referee/Buff \
+    /serial/referee/RobotHurt \
+    /serial/referee/ShootData \
+    /serial/referee/BulletRemaining \
+    '
+Restart=always
+RestartSec=1
+StandardOutput=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+StandardError=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+
+[Install]
+WantedBy=multi-user.target
+

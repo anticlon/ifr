@@ -1,0 +1,24 @@
+camera:
+  ros__parameters:
+    analog_gain: 0.0
+    camera_info_url: package://daheng_camera/config/camera_info.yaml
+    camera_name: dxi_camera
+    cvtype: 0
+    exposure_time: 1000.0
+    flip: false
+    fps: 100.0
+    use_sensor_data_qos: false
+    use_trigger: -1
+    rgb_balance:
+      r: 1.5117
+      g: 1.0000
+      b: 2.4844
+line_detect:
+  ros__parameters:
+    baudrate: 115200
+    bytesize: 8
+    flowcontrol: 0
+    parity: 0
+    port: /dev/ttyACM0
+    stopbits: 1
+    timeout: 500

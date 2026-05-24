@@ -1,0 +1,15 @@
+[Unit]
+Description=Timekeeper Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+ExecStart={{ROOT_DIR}}/tools/timekeeper.bash {{ROOT_DIR}}/logs/{{SRV_NAME}}.time
+Restart=always
+Environment="WRITE_INTERVAL=10" 
+StandardOutput=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+StandardError=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+
+[Install]
+WantedBy=multi-user.target

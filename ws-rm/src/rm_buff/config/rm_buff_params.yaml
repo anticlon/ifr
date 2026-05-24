@@ -1,0 +1,65 @@
+# RM Buff Node Parameters
+# 
+# This file contains the default parameters for the rm_buff node.
+# Copy this file and modify values as needed for your specific setup.
+
+/**:
+  ros__parameters:
+    
+    # Color threshold for binary segmentation (0-255)
+    # Higher values make the detector more sensitive to the target color
+    color_thresh: 160
+    
+    # Enable debug image publishing
+    # When true, publishes binary and detected images for debugging
+    debug_show: false
+
+    # Debug image publishing interval in milliseconds
+    # Controls the frequency of debug image topic publishing
+    # Default: 500ms (2Hz), set to 0 to publish every frame
+    debug_image_interval_ms: 500
+
+    # Diagnostics publishing interval in milliseconds
+    # Controls the frequency of RuneDiagnostics and 3D Marker publishing
+    # Default: 100ms (10Hz)
+    diagnostics_interval_ms: 100
+
+# Detector Parameters
+# These can be overridden via the RuneDetectorParam.yml files
+
+# RuneDetectorParam defaults:
+# - GRAY_THRESHOLD_RED: 80
+# - GRAY_THRESHOLD_BLUE: 80
+# - MIN_CONTOUR_AREA: 20
+# - MAX_CONTOUR_AREA: 20000
+# - BIG_ACTIVE_FAN_AREA: 1000
+# - ACTIVE_FAN_CONCENTRICITY_RATIO: 0.08
+# - MIN_FORCE_CONSTRUCT_ANGLE: 45
+# - INACTIVE_TARGET_ACCURACY: 0.95
+# - ACTIVE_TARGET_ACCURACY: 0.8
+# - INACTIVE_FAN_ACCURACY: 0.95
+# - MIN_INACTIVE_FAN_ACCURACY: 0.8
+# - ACTIVE_FAN_ACCURACY: 0.95
+# - MIN_CENTER_ACCURACY: 0.80
+# - MAX_DISTANCE_RATIO: 1.5
+# - MAX_MATCH_DEVIATION_RATIO: 0.2
+# - ESTIMATE_CENTER_VALID_TIME: 4.0
+# - CENTER_FORCE_CONSTRUCT_WINDOW_RATIO: 0.2
+# - ENABLE_CENTER_FORCE_CONSTRUCT_WINDOW: true
+
+# RuneGroupParam defaults:
+# - MAX_VANISH_NUMBER: 10
+# - RAW_DATAS_SIZE: 100
+# - ENABLE_EXTREME_VALUE_FILTER: true
+# - MAX_DISTANCE: 10000.0
+# - MIN_DISTANCE: 100.0
+# - MAX_X_DEVIATION: 500.0
+# - MAX_Y_DEVIATION: 500.0
+# - MAX_Z_DEVIATION: 500.0
+# - MAX_YAW_DEVIATION: 1.0
+# - MAX_PITCH_DEVIATION: 1.0
+# - MAX_ROLL_DEVIATION: 1.0
+# - MAX_YAW_DEVIATION_ANGLE: 60.0
+# - MAX_PITCH_DEVIATION_ANGLE: 60.0
+# - MAX_ROTATE_YAW: 45.0
+# - MAX_ROTATE_PITCH: 45.0

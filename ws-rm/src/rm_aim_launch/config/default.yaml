@@ -1,0 +1,188 @@
+rm_buff:
+  ros__parameters:
+    color_thresh: 45
+    debug_show: true
+    debug_image_interval_ms: 500
+
+buff_tracker:
+  ros__parameters:
+    # 蓝方图像阈值相关
+    val_BLUE_CUDA_ARMOR_THRESHOLD: 130  #50
+    val_BLUE_CUDA_ARMOR_THRESHOLD_RED: 0.9
+    val_BLUE_CUDA_ARMOR_THRESHOLD_GREEN: 0.1
+    val_BLUE_CUDA_ARMOR_THRESHOLD_BLUE: 0.0
+    val_BLUE_CUDA_ARROW_THRESHOLD: 180 #204
+    val_BLUE_CUDA_ARROW_THRESHOLD_RED: 0.9
+    val_BLUE_CUDA_ARROW_THRESHOLD_GREEN: 0.1
+    val_BLUE_CUDA_ARROW_THRESHOLD_BLUE: 0.0
+    # 红方图像阈值相关
+    val_RED_CUDA_ARMOR_THRESHOLD: 130  #50
+    val_RED_CUDA_ARMOR_THRESHOLD_RED: 0.9
+    val_RED_CUDA_ARMOR_THRESHOLD_GREEN: 0.1
+    val_RED_CUDA_ARMOR_THRESHOLD_BLUE: 0.0
+    val_RED_CUDA_ARROW_THRESHOLD: 180 #204
+    val_RED_CUDA_ARROW_THRESHOLD_RED: 0.9
+    val_RED_CUDA_ARROW_THRESHOLD_GREEN: 0.1
+    val_RED_CUDA_ARROW_THRESHOLD_BLUE: 0.0
+    # 蓝方图像阈值相关(HSV)
+    val_BLUE_CUDA_ARROW_HL: 100
+    val_BLUE_CUDA_ARROW_HH: 140
+    val_BLUE_CUDA_ARROW_SL: 150
+    val_BLUE_CUDA_ARROW_SH: 255
+    val_BLUE_CUDA_ARROW_VL: 50
+    val_BLUE_CUDA_ARROW_VH: 255
+
+    val_BLUE_CUDA_ARMOR_HL: 100
+    val_BLUE_CUDA_ARMOR_HH: 140
+    val_BLUE_CUDA_ARMOR_SL: 150
+    val_BLUE_CUDA_ARMOR_SH: 255
+    val_BLUE_CUDA_ARMOR_VL: 50
+    val_BLUE_CUDA_ARMOR_VH: 255
+    # 红方图像阈值相关(HSV)
+    val_RED_CUDA_ARROW_HL: 170
+    val_RED_CUDA_ARROW_HH: 10
+    val_RED_CUDA_ARROW_SL: 150
+    val_RED_CUDA_ARROW_SH: 255
+    val_RED_CUDA_ARROW_VL: 50
+    val_RED_CUDA_ARROW_VH: 255
+
+    val_RED_CUDA_ARMOR_HL: 170
+    val_RED_CUDA_ARMOR_HH: 10
+    val_RED_CUDA_ARMOR_SL: 150
+    val_RED_CUDA_ARMOR_SH: 255
+    val_RED_CUDA_ARMOR_VL: 50
+    val_RED_CUDA_ARMOR_VH: 255
+    # 流水灯相关
+    val_MAX_ARROW_LIGHTLINE_ASPECT_RATIO: 3.0
+    val_MAX_ARROW_LIGHTLINE_AREA: 600.0
+    val_MIN_ARROW_LIGHTLINE_AREA: 15.0
+    # 十字标相关
+    val_MAX_ARMOR_TARGETSHAPE_CONTOUR_AREA: 100000.0
+    val_MIN_ARMOR_TARGETSHAPE_CONTOUR_AREA: 500.0
+    val_MAX_ARMOR_TARGETSHAPE_ASPECT_RATIO: 3.7
+    val_MIN_ARMOR_TARGETSHAPE_CHILDREN_NUM: 4
+    val_MAX_ARMOR_TARGETSHAPE_CHILDREN_NUM: 10
+    # 流水灯条相关
+    val_MIN_ARROW_LIGHTLINE_NUM: 3
+    val_MAX_ARROW_LIGHTLINE_NUM: 13
+    val_MIN_ARROW_ASPECT_RATIO: 2.0
+    val_MAX_ARROW_ASPECT_RATIO: 12.0
+    val_MAX_ARROW_AREA: 25000.0
+    # 中心R相关
+    val_MIN_CENTER_AREA: 15.0
+    val_MAX_CENTER_AREA: 600.0
+    val_MAX_CENTER_ASPECT_RATIO: 2.0
+    # ROI相关
+    val_LOCAL_ROI_LENTH: 85.0
+    val_LOCAL_ROI_DISTANCE_RATIO: 1.2
+    val_GLOBAL_ROI_LENGTH_RATIO: 1.4
+    # 延时
+    val_DELTA_TIME: 0.01
+    # EF相关
+    val_MIN_NUM2FIT: 30
+    val_RANSAC_CONFIDENCE: 0.99
+    val_INLIER_THRESHOLD: 5.0
+    val_MAX_ITERATIONS: 10
+    val_MAX_MAPPING_HISTORY: 1
+    val_MAX_POINTS: 100
+    val_MIN_INLIER_RATIO: 0.5
+    val_MIN_POINT_DISTENCE: 3.0
+    val_MIN_SAMPLES: 6
+    # 能量机关模式
+    val_BUFF_MODE: 1
+    
+rm_processor:
+  ros__parameters:
+    ekf:
+      r_xyz_factor: 0.05
+      r_yaw: 0.03
+      sigma2_q_r: 800.0
+      sigma2_q_xyz: 200.0
+      sigma2_q_yaw: 200.0
+    max_armor_distance: 10.0
+    target_frame: odom
+    tracker:
+      lost_time_thres: 0.3
+      max_match_distance: 0.15
+      max_match_yaw_diff: 1.0
+      tracking_thres: 5
+rm_serial:
+  ros__parameters:
+    baudrate: 115200
+    bytesize: 8
+    flowcontrol: 0
+    tc.v0: 30.0
+    tc.gyro_thresold: 1.57079632679
+    tc.time_delta: -0.5
+    tc.amy: 0.785398163397
+    parity: 0
+    port: /dev/ttyACM0 # USB0 - USB-TTL, # THS0 - 串口直连, # ACM0 - USB直连
+    stopbits: 1
+    timeout: 500
+    port_name: serial_port #如果使用串口，填serial_port
+    default_aim_type: 0
+    default_team: 0
+    default_use_forecast: true
+    force_flush_time: 5000
+rm_finder:
+  ros__parameters:
+    model_name: model-ifr
+    val_debug_show_extra: true
+    val_maxAngleDistance: 12.0
+    val_maxAngleMiss: 10.0
+    val_maxAspectRatio: 50.0
+    val_maxSizeRatio: 60000.0
+    val_minAreaSimilarity: 0.33
+    val_minAspectRatio: 2.0
+    val_minHeightSimilarity: 0.8
+    val_minSizeRatio: 10.0
+    val_minWidthSimilarity: 0.35
+    val_model_threshold: 0.8
+    val_rrMaxAngle: 40.0
+    val_submat_threshold_high: 35
+    val_submat_threshold_low: 3
+    val_threshold_cuda_red_hlow: 100
+    val_threshold_cuda_red_hhigh: 124
+    val_threshold_cuda_red_slow: 150
+    val_threshold_cuda_red_shigh: 255
+    val_threshold_cuda_red_vlow: 50
+    val_threshold_cuda_red_vhigh: 255
+    val_threshold_cuda_blue_hlow: 100
+    val_threshold_cuda_blue_hhigh: 124
+    val_threshold_cuda_blue_slow: 150
+    val_threshold_cuda_blue_shigh: 255
+    val_threshold_cuda_blue_vlow: 50
+    val_threshold_cuda_blue_vhigh: 255
+    val_enable_distance_compensation: true
+    val_compensate_model: 3
+    # val_compensate_linear_k: 0.9185
+    # val_compensate_linear_b: 0.1067
+    # val_compensate_quadratic_a: 0.0
+    # 分段1 (0~3米)
+    val_compensate_segment1_max: 3.0
+    val_compensate_segment1_k: 0.92
+    val_compensate_segment1_b: 0.1
+
+    # 分段2 (3~5米)
+    val_compensate_segment2_max: 5.0
+    val_compensate_segment2_k: 0.8714
+    val_compensate_segment2_b: 0.2
+
+    # 分段3 (>5米)
+    val_compensate_segment3_k: 0.82
+    val_compensate_segment3_b: 0.3
+    val_use_predict: false
+camera:
+  ros__parameters:
+    analog_gain: 0
+    camera_info_url: package://daheng_camera/config/camera_info.yaml
+    camera_name: dxi_camera
+    cvtype: 0
+    exposure_time: 3500.0
+    flip: false
+    fps: 100.0
+    use_sensor_data_qos: false
+    use_trigger: -1
+rm_gimbal_description:
+  ros__parameters:
+    robot: "rm_2025_INFANTRY_3"

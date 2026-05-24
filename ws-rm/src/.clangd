@@ -1,0 +1,17 @@
+CompileFlags:
+  Remove: 
+    - "-march=native"
+    - "-flto=*"
+---
+If:
+  PathMatch: .*\.cu
+CompileFlags:
+  Remove: 
+    - "--options-file"
+    - "--generate-code=arch=*"
+    - "-forward-unknown-to-host-compiler"
+    - "-rdc=true"
+CompileFlags:
+  Add:
+    # ROS 2 依赖包路径（根据实际情况修改）
+     -L/opt/ros/foxy/include/*

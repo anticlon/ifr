@@ -1,0 +1,19 @@
+[Unit]
+Description=Auto Aim Service for ROS2
+After=network.target
+
+[Service]
+Type=simple
+User=ifr
+WorkingDirectory={{ROOT_DIR}}/ws-rc24
+Environment="ROS_LOCALHOST_ONLY=1"
+ExecStartPre=/bin/rm -f {{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+ExecStartPre=/home/ifr/ifr-ros2/ws-rc24/src/rc24_ball_detect/check_serial_port.sh
+ExecStart=/bin/bash -c '{{ROOT_DIR}}/tools/log_head.bash ; source /opt/ros/foxy/setup.bash; source {{ROOT_DIR}}/ws-cv/install/local_setup.bash; source {{ROOT_DIR}}/ws-rc24/install/local_setup.bash; {{ROOT_DIR}}/ws-rc24/src/rc24_ball_detect/check_serial_port.sh; export SERIAL_PORT=$SERIAL_PORT; ros2 launch rc24_ball_detect camera.launch.py'
+Restart=always
+RestartSec=1
+StandardOutput=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+StandardError=file:{{ROOT_DIR}}/logs/{{SRV_NAME}}.log
+
+[Install]
+WantedBy=multi-user.target

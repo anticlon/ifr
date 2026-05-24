@@ -1,0 +1,16 @@
+camera:
+  ros__parameters:
+    open_type: ['index']    
+    cameras: ['1'] # 相机标识, 如sn, index等
+    namespaces: ['/cam1']    
+camera.cam0:
+  ros__parameters:
+    analog_gain: 0.0
+    camera_info_url: package://daheng_camera/config/camera_info.yaml
+    camera_name: camera_1
+    cvtype: 0
+    exposure_time: 1000.0
+    flip: false
+    fps: 100.0
+    use_sensor_data_qos: false
+    use_trigger: -1

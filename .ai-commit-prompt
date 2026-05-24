@@ -1,0 +1,9 @@
+This repository is a ROS2 multi-repository management repository, where each git submodule is located in `./ws-[module]/src`. The repository provides a series of tools to facilitate program configuration, including:
+
+- `./deploy`: Deployment tools
+- `./logs`: Log storage and logging tools
+- `./records`: Storage for recordings and tools for recording conversion
+- `./tasks`: Program launch service configurations
+- `./tools`: A collection of small Python-based tools
+
+Generally, submodule version updates do not need to be mentioned; the focus should be primarily on the content of this repository itself.

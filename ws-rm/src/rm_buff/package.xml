@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+    <name>rm_buff</name>
+    <version>0.0.1</version>
+    <description>华南虎战队神符（能量机关）识别ROS2节点 (Buff/Rune Detector for RoboMaster)</description>
+    <maintainer email="scut_southchinatiger@example.com">SCUT SouthChinaTiger</maintainer>
+    <license>AGPLv3</license>
+    <buildtool_depend>ament_cmake</buildtool_depend>
+    <depend>rclcpp</depend>
+    <depend>rclcpp_components</depend>
+    <depend>sensor_msgs</depend>
+    <depend>geometry_msgs</depend>
+    <depend>cv_bridge</depend>
+    <depend>image_transport</depend>
+    <depend>OpenCV</depend>
+    <depend>rm_interface</depend>
+    <depend>rm_common</depend>
+    <depend>ifr_interface</depend>
+    <depend>foxglove_msgs</depend>
+    <test_depend>ament_lint_auto</test_depend>
+    <test_depend>ament_lint_common</test_depend>
+    <exec_depend>launch_ros</exec_depend>
+    <export>
+        <build_type>ament_cmake</build_type>
+    </export>
+</package>
